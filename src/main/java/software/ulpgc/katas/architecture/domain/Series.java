@@ -8,6 +8,7 @@ public record Series(int[] values) {
     }
     public Series put(int n){
         int [] newValues = Arrays.copyOf(values, values.length +1);
+        newValues[values.length] = n;
         return new Series(newValues);
     }
 

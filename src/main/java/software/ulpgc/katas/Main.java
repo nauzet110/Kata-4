@@ -20,7 +20,7 @@ public class Main {
     private static final Gson GSON = new Gson();
     private  static  final UseCase USE_CASE = new CalculateFibonacciSeriesUseCase(new GsonSeriesSerializer());
 
-    private static void main(String[] args){
+    public static void main(String[] args){
         Javalin.create(Main::init).start(PORT);
     }
 

@@ -1,6 +1,6 @@
 package software.ulpgc.katas.architecture.usecases;
 
-import org.junit.Test;
+import org.junit.jupiter.api.Test;
 import software.ulpgc.katas.architecture.domain.InvalidInputException;
 import software.ulpgc.katas.architecture.ports.Input;
 import software.ulpgc.katas.architecture.ports.Output;
