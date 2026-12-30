@@ -1,13 +1,13 @@
 package software.ulpgc.katas.architecture.usecases;
 
-import org.junit.*;
+import org.junit.jupiter.api.Test;
 import software.ulpgc.katas.architecture.domain.InvalidInputException;
 import software.ulpgc.katas.architecture.ports.Input;
 import software.ulpgc.katas.architecture.ports.Output;
 import software.ulpgc.katas.infrastructure.adapters.GsonSeriesSerializer;
 
-import static org.junit.Assert.assertEquals;
-import static org.junit.Assert.assertThrows;
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertThrows;
 
 class CalculateFibonacciSeriesUseCaseTest {
     private final CalculateFibonacciSeriesUseCase useCase= new CalculateFibonacciSeriesUseCase(new GsonSeriesSerializer());
