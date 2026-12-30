@@ -15,12 +15,12 @@ class CalculateFibonacciSeriesUseCaseTest {
     @Test
     void calculates_fibonacci_series_for_valid_length(){
         Output output = useCase.execute(inputOf(7));
-        assertEquals("[0,1,1,2,3,5,8]", output.result());
+        assertEquals("{\"values\":[0,1,1,2,3,5,8]}", output.result());
     }
     @Test
     void returns_empty_series_for_zero(){
         Output output = useCase.execute(inputOf(0));
-        assertEquals("[]", output.result());
+        assertEquals("{\"values\":[]}", output.result());
     }
     @Test
     void rejects_negative_length(){
